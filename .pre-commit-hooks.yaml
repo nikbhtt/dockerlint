@@ -1,0 +1,5 @@
+- id: dockerlint
+  name: dockerlint (Dockerfile hardening)
+  entry: dockerlint scan
+  language: python
+  files: (^|/)(Dockerfile|Containerfile)(\..*)?$|\.dockerfile$
